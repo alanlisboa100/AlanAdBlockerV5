@@ -1,0 +1,33 @@
+# Alan AdBlocker v5 DNS ONLY - lista bem segura
+# Não coloque google, cloudflare, firebase ou servidor desconhecido aqui.
+
+unityads.unity3d.com
+auction.unityads.unity3d.com
+webview.unityads.unity3d.com
+config.unityads.unity3d.com
+
+ironsrc.com
+supersonicads.com
+outcome-ssp.supersonicads.com
+
+vungle.com
+api.vungle.com
+ads.api.vungle.com
+
+fyber.com
+inner-active.mobi
+inner-active.com
+
+bigo.sg
+bigossp.com
+
+mbridge.com
+mbridge.io
+mintegral.com
+
+inmobi.com
+ads.inmobi.com
+
+pangle.io
+pangolin-sdk-toutiao.com
+smartadserver.com

@@ -1,0 +1,11 @@
+# Android/Gradle
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+
+# Artifacts baixados no Termux
+apk-baixado/
+apk-v3/
+apk-v4/
